@@ -17,7 +17,10 @@ _sieveOfEratosthenes()_ method scales well upto 1 million although method can be
 
 _printMultiplicationTable()_ is exposed as public method as it can be used to print any multplication table by passing array of integers.
 
-**PrimeMatrixTest.java** has junits for _printMultiplicationTable()_ and  _getPrimeNumbers()_
+The test class **PrimeMatrixTest.java** has junits for _printMultiplicationTable()_ and  _getPrimeNumbers()_
+These junits are either run from PrimeMatrixTest.java by right clicking on the class as 'Run As' JUnit Test in an IDE (eclipse) or run as Java Application by running **PrimeMatrixTestRunner.java**.
+
+The **PrimeMatrixTestRunner.java** can be run outside of the project as well.
 
 
 
