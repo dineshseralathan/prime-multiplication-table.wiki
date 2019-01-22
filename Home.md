@@ -7,7 +7,7 @@ The class **PrimeMatrix.java** has 3 static methods
 * _getPrimeNumbers()_ - returns prime number array for a given number
 * _printMultiplicationTable()_ - prints multiplication table for a given prime number array
 
-> seive of Eratosthenes> algorithm is leveraged to calculate the prime numbers up front (i.e cache) for  up to 100000000. This can be overriden by passing customLimit to sieveOfEratosthenes() method.
+> seive of Eratosthenes algorithm is leveraged to calculate the prime numbers up front (i.e cache) for  up to 100000000. This can be overriden by passing customLimit to sieveOfEratosthenes() method.
 
 The time complexity of _sieveOfEratosthenes() is O(NlogN(logN)) where N is the given number up to which we find the prime numbers.
 Time complexity for Prime multiplication is O(N*N). 
