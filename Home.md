@@ -12,7 +12,7 @@ The class **PrimeMatrix.java** has 3 static methods
 The time complexity of _sieveOfEratosthenes()_ is O(NlogN(logN)) where N is the given number up to which we find the prime numbers.
 
 Time complexity for Prime multiplication is O(n*n). where n is the number of prime numbers. The overall time complexity is  
- O(NlogN(logN)) + O(n*n) + O(n) if other 2 methods are factored in.
+ O(NlogN(logN)) + O(n**n) + O(n) if other 2 methods are factored in.
 
 Time complexity for _getPrimeNumbers()_ is O(n) where n is input for the method. Since this method already leverages the _sieveOfEratosthenes()_ actual time complexity is  O(NlogN(logN)) + O(n)
 
