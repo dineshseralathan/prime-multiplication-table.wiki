@@ -9,8 +9,14 @@ The class **PrimeMatrix.java** has 3 static methods
 
 > seive of Eratosthenes algorithm is leveraged to calculate the prime numbers up front (i.e cache) for  up to 100000000. This can be overriden by passing customLimit to sieveOfEratosthenes() method.
 
-The time complexity of _sieveOfEratosthenes() is O(NlogN(logN)) where N is the given number up to which we find the prime numbers.
+The time complexity of _sieveOfEratosthenes()_ is O(NlogN(logN)) where N is the given number up to which we find the prime numbers.
 Time complexity for Prime multiplication is O(N*N). 
+
 The product of prime numbers are not cached (half of the table values are repeated) since it is a constant factor compared to overall time complexity.
+_sieveOfEratosthenes()_ method scales well upto 1 million although method can be used to find prime number beyond.
+
+_printMultiplicationTable()_ is exposed as public method as it can be used to print any multplication table by passing array of integers.
+**PrimeMatrixTest.java** has junits for _printMultiplicationTable()_ and  _getPrimeNumbers()_
+
 
 
