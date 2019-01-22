@@ -26,5 +26,7 @@ These junits are either run from PrimeMatrixTest.java by right clicking on the c
 
 The **PrimeMatrixTestRunner.java** can be run outside of the project as well.
 
+To run the junits, junit.jar (I have used v4.11), org.hamcrest.core_1.3.0.v201303031735.jar and systems-rules-1.19.0.jars are needed. The executable jar has these necessary jars. Please refer README for how to get the systems-rules.jar
+
 
 
