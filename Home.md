@@ -16,6 +16,7 @@ The product of prime numbers are not cached (half of the table values are repeat
 _sieveOfEratosthenes()_ method scales well upto 1 million although method can be used to find prime number beyond.
 
 _printMultiplicationTable()_ is exposed as public method as it can be used to print any multplication table by passing array of integers.
+
 **PrimeMatrixTest.java** has junits for _printMultiplicationTable()_ and  _getPrimeNumbers()_
 
 
